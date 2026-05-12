@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/* Pagination Laravel — sesuaikan warna ke biru */
+nav[aria-label="Pagination Navigation"] span,
+nav[aria-label="Pagination Navigation"] a {
+    @apply text-sm;
+}
